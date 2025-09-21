@@ -1,0 +1,14 @@
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\bin\Debug\net8.0\crud-api-database-first.repository.deps.json
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\bin\Debug\net8.0\crud-api-database-first.repository.runtimeconfig.json
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\bin\Debug\net8.0\crud-api-database-first.repository.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\bin\Debug\net8.0\crud-api-database-first.repository.pdb
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.csproj.AssemblyReference.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.AssemblyInfoInputs.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.AssemblyInfo.cs
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.csproj.CoreCompileInputs.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\refint\crud-api-database-first.repository.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.pdb
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\crud-api-database-first.repository.genruntimeconfig.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.repository\obj\Debug\net8.0\ref\crud-api-database-first.repository.dll

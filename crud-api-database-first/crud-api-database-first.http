@@ -1,0 +1,6 @@
+@crud_api_database_first_HostAddress = http://localhost:5279
+
+GET {{crud_api_database_first_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2FDCEE1-F4C3-4FD1-BDD3-F6503901FCA6}|..\\crud-api-database-first.service\\crud-api-database-first.service.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.service\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518AAD5F-3A32-47B3-B4C3-6A8655067FA7}|..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2FDCEE1-F4C3-4FD1-BDD3-F6503901FCA6}|..\\crud-api-database-first.service\\crud-api-database-first.service.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.service\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518AAD5F-3A32-47B3-B4C3-6A8655067FA7}|..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|solutionrelative:startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518AAD5F-3A32-47B3-B4C3-6A8655067FA7}|..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2FDCEE1-F4C3-4FD1-BDD3-F6503901FCA6}|..\\crud-api-database-first.service\\crud-api-database-first.service.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.service\\crud-api-database-first.service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8ED00B1C-1D4C-4CF2-A026-750CF19453C2}|crud-api-database-first.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2FDCEE1-F4C3-4FD1-BDD3-F6503901FCA6}|..\\crud-api-database-first.service\\crud-api-database-first.service.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.service\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{518AAD5F-3A32-47B3-B4C3-6A8655067FA7}|..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj|d:\\learning_project\\dotnet\\crud-api-database-first\\crud-api-database-first.repository\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.service\\EmployeeService.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\EmployeeService.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.service\\EmployeeService.cs",
+              "ViewState": "AgIAAAYAAAAAZ2ZmZmYEwBUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:53:29.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.repository\\EmployeeRepository.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:51:01.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:55:21.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.service\\IEmployeeService.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\IEmployeeService.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.service\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:52:32.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:58:38.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Startup.cs",
+              "RelativeDocumentMoniker": "Startup.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\Startup.cs",
+              "RelativeToolTip": "Startup.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:59:49.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.repository\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:50:09.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.repository\\Models\\AppDbContext.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.repository\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T16:18:58.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "crud-api-database-first.repository.csproj",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj",
+              "RelativeToolTip": "..\\crud-api-database-first.repository\\crud-api-database-first.repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T15:10:26.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "crud-api-database-first.service.csproj",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\crud-api-database-first.service.csproj",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.service\\crud-api-database-first.service.csproj",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\crud-api-database-first.service.csproj",
+              "RelativeToolTip": "..\\crud-api-database-first.service\\crud-api-database-first.service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-20T15:05:22.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T15:28:05.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\Class1.cs",
+              "RelativeDocumentMoniker": "..\\crud-api-database-first.service\\Class1.cs",
+              "ToolTip": "D:\\Learning_project\\DotNet\\crud-api-database-first\\crud-api-database-first.service\\Class1.cs",
+              "RelativeToolTip": "..\\crud-api-database-first.service\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:48:30.135Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

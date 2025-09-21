@@ -1,0 +1,15 @@
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\bin\Debug\net8.0\crud-api-database-first.service.deps.json
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\bin\Debug\net8.0\crud-api-database-first.service.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\bin\Debug\net8.0\crud-api-database-first.service.pdb
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.GeneratedMSBuildEditorConfig.editorconfig
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.AssemblyInfoInputs.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.AssemblyInfo.cs
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.csproj.CoreCompileInputs.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\refint\crud-api-database-first.service.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.pdb
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\ref\crud-api-database-first.service.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\bin\Debug\net8.0\crud-api-database-first.repository.dll
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\bin\Debug\net8.0\crud-api-database-first.repository.pdb
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api-database-first.service.csproj.AssemblyReference.cache
+D:\Learning_project\DotNet\crud-api-database-first\crud-api-database-first.service\obj\Debug\net8.0\crud-api.394DD70D.Up2Date
